@@ -49,5 +49,8 @@ print(d)
 #print (d)
 """
 
+a,b,c = "codegnan",9,45
+print(a,b,c)
+
 ##indentifiers --> identifiers given to variables, functions,classes,moddules...
 #They also follow the rules of variables..
