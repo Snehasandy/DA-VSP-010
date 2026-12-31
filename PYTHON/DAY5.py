@@ -23,7 +23,7 @@ print(2+3.5+True-35+2+5j)
 print(True*45)
 print(False*0+35)
 #Follow BODMAS RULE--> Brackets,divisions,multipications,additions,substraction
-'''
+
 #Sequence Types--->LISTS,STRINGS,FROZENSETS,TUPLES,MAPPING(dictonary)
 
 #Sequence is based on colllection of objects(same/different)
@@ -44,11 +44,11 @@ SUBJECTS=['PYTHON',1.5,'MYSQL',1.2,'APTITUDE']
 #print(a)
 #b=float(SUBJECTS)
 #c=complex(SUBJECTS)
-'''d=bool(SUBJECTS)
+ool(SUBJECTS)
 print(d)
 e=bool([])
 print(e)
-'''
+
 
 #Strings--->Sequnce of unicode chaaracters,where we use single,double
 #Strings aea indexed, ordered immutable sequence
@@ -65,8 +65,14 @@ print(float(a))
 print(bool(a))
 print(int(4554))
 c='12.45'
+d=float(c)
+e=[1,2,3]
+f=str(e)
+print(f)
+#print(len(f))  #every char is mapping into index
+'''
 
-
+#tuples-->it is an indexed ordred immutables
 
 
 
