@@ -68,11 +68,23 @@ print(user['name'],user['college'])
 #multi line comments (doc strings)->triple single quotes
 
 
+#operators-------> operators perform operations over operands
+#arithmetic operators----------->+,-,*,/(FLOAT DIVISION),//(FLOORING DIVISION),%(MODULUS),**(EXPONENTIALS)
+#comparison operators (relational operators)
+#assignment operators
+#logical operqators---------->and, or ,not
+#identity operators---------->is,is not
+#membership operators-------->in,not in
+#bitwise operators
 
 
-
-
-
+price=44
+quantity=2
+print(price*quantity)
+print(price/2)#RESULT IS ALWAYS FLOAT
+print(price//2)#RETURN RESULT IN INTEGER
+print(price%2)#RETURNS REMAINDER
+print(price**2)#RETURNS 
 
 
 
